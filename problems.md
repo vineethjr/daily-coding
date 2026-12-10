@@ -1201,3 +1201,8 @@ Only one valid answer exists.
 - 💡 Approach: 
 - 💻 Code: 
 
+### 📅 2026-12-10
+- 🧠 Problem: Solve a DSA question (Array / String / DP)
+- 💡 Approach: 
+- 💻 Code: 
+
